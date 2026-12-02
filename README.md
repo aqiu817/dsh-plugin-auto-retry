@@ -10,7 +10,7 @@ DeepSeek Harness 宿主侧插件。它挂在官方 `@deepseek-ai/dsh-llm-retry` 
 
 [![CI](https://github.com/aqiu817/dsh-plugin-auto-retry/actions/workflows/ci.yml/badge.svg)](https://github.com/aqiu817/dsh-plugin-auto-retry/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/dsh-plugin-auto-retry)](https://www.npmjs.com/package/dsh-plugin-auto-retry)
-[![license](https://img.shields.io/badge/license-MIT-blue)](#license)
+[![license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 ![node](https://img.shields.io/badge/node-%3E%3D22-informational)
 
 <img width="701" height="325" alt="image" src="https://github.com/user-attachments/assets/88ab836f-8b19-40f4-83e9-2559914f49b8" />
@@ -456,4 +456,4 @@ cordis.patch.yml 组合声明
 
 ## License
 
-[MIT](./LICENSE) © 2026 Rina
+[Apache-2.0](./LICENSE) © 2026 Rina
